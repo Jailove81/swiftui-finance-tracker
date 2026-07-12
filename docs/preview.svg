@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" role="img" aria-label="FinanceTracker app screens: Dashboard with income/expenses/net and a category donut, a grouped Transactions list, and Budgets with progress bars" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect x="1" y="1" width="858" height="468" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="40" font-size="19" font-weight="700" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">FinanceTracker</text>
+  <text x="220" y="40" font-size="14" fill="#656d76">— a simple money app for iPhone</text>
+
+  <g>
+    <rect x="40" y="60" width="238" height="392" rx="30" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="50" y="72" width="218" height="368" rx="22" fill="#f6f8fa"/>
+    <rect x="139" y="78" width="40" height="8" rx="4" fill="#d0d7de"/>
+    <text x="66" y="112" font-size="16" font-weight="700" fill="#1f2328">Dashboard</text>
+    <text x="159" y="140" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2328">&#8249;  July 2026  &#8250;</text>
+    <rect x="64" y="152" width="62" height="52" rx="8" fill="#ffffff" stroke="#e1e4e8"/><text x="72" y="172" font-size="10" fill="#656d76">Income</text><text x="72" y="190" font-size="12" font-weight="700" fill="#1a7f37">$2,500</text>
+    <rect x="130" y="152" width="58" height="52" rx="8" fill="#ffffff" stroke="#e1e4e8"/><text x="138" y="172" font-size="10" fill="#656d76">Spend</text><text x="138" y="190" font-size="12" font-weight="700" fill="#cf222e">$117</text>
+    <rect x="192" y="152" width="62" height="52" rx="8" fill="#ffffff" stroke="#e1e4e8"/><text x="200" y="172" font-size="10" fill="#656d76">Net</text><text x="200" y="190" font-size="12" font-weight="700" fill="#1f2328">$2,383</text>
+    <circle cx="159" cy="290" r="42" fill="none" stroke="#eaeef2" stroke-width="14"/>
+    <circle cx="159" cy="290" r="42" fill="none" stroke="#cf222e" stroke-width="14" stroke-dasharray="132 999" transform="rotate(-90 159 290)"/>
+    <circle cx="159" cy="290" r="42" fill="none" stroke="#0969da" stroke-width="14" stroke-dasharray="79 999" stroke-dashoffset="-132" transform="rotate(-90 159 290)"/>
+    <circle cx="159" cy="290" r="42" fill="none" stroke="#8250df" stroke-width="14" stroke-dasharray="53 999" stroke-dashoffset="-211" transform="rotate(-90 159 290)"/>
+    <text x="159" y="295" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2328">spend</text>
+    <g font-size="10.5"><rect x="70" y="352" width="9" height="9" rx="2" fill="#cf222e"/><text x="84" y="361" fill="#656d76">Food</text><rect x="128" y="352" width="9" height="9" rx="2" fill="#0969da"/><text x="142" y="361" fill="#656d76">Transport</text><rect x="70" y="370" width="9" height="9" rx="2" fill="#8250df"/><text x="84" y="379" fill="#656d76">Fun</text></g>
+    <rect x="50" y="408" width="218" height="32" rx="0" fill="#ffffff"/><line x1="50" y1="408" x2="268" y2="408" stroke="#e1e4e8"/>
+    <text x="82" y="428" font-size="10.5" font-weight="700" fill="#0969da">Dashboard</text><text x="150" y="428" font-size="10.5" fill="#8c959f">Transactions</text><text x="232" y="428" font-size="10.5" fill="#8c959f">Budgets</text>
+  </g>
+
+  <g>
+    <rect x="311" y="60" width="238" height="392" rx="30" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="321" y="72" width="218" height="368" rx="22" fill="#f6f8fa"/>
+    <rect x="410" y="78" width="40" height="8" rx="4" fill="#d0d7de"/>
+    <text x="337" y="112" font-size="16" font-weight="700" fill="#1f2328">Transactions</text>
+    <circle cx="522" cy="106" r="12" fill="#ddf4ff"/><text x="522" y="111" text-anchor="middle" font-size="15" font-weight="700" fill="#0969da">+</text>
+    <text x="337" y="140" font-size="11" font-weight="600" fill="#8c959f">JUL 12</text>
+    <g>
+      <rect x="331" y="150" width="198" height="40" rx="8" fill="#ffffff" stroke="#e1e4e8"/><circle cx="352" cy="170" r="10" fill="#e6f7ec"/><text x="368" y="167" font-size="12" fill="#1f2328">Salary</text><text x="368" y="182" font-size="10" fill="#8c959f">Income</text><text x="518" y="174" text-anchor="end" font-size="12" font-weight="700" fill="#1a7f37">+$2,500</text>
+      <rect x="331" y="196" width="198" height="40" rx="8" fill="#ffffff" stroke="#e1e4e8"/><circle cx="352" cy="216" r="10" fill="#fbe9e7"/><text x="368" y="213" font-size="12" fill="#1f2328">Groceries</text><text x="368" y="228" font-size="10" fill="#8c959f">Food</text><text x="518" y="220" text-anchor="end" font-size="12" font-weight="700" fill="#cf222e">-$42</text>
+      <rect x="331" y="242" width="198" height="40" rx="8" fill="#ffffff" stroke="#e1e4e8"/><circle cx="352" cy="262" r="10" fill="#e6f0ff"/><text x="368" y="259" font-size="12" fill="#1f2328">Bus pass</text><text x="368" y="274" font-size="10" fill="#8c959f">Transport</text><text x="518" y="266" text-anchor="end" font-size="12" font-weight="700" fill="#cf222e">-$15</text>
+      <rect x="331" y="288" width="198" height="40" rx="8" fill="#ffffff" stroke="#e1e4e8"/><circle cx="352" cy="308" r="10" fill="#f3eafe"/><text x="368" y="305" font-size="12" fill="#1f2328">Concert</text><text x="368" y="320" font-size="10" fill="#8c959f">Fun</text><text x="518" y="312" text-anchor="end" font-size="12" font-weight="700" fill="#cf222e">-$60</text>
+    </g>
+    <rect x="321" y="408" width="218" height="32" fill="#ffffff"/><line x1="321" y1="408" x2="539" y2="408" stroke="#e1e4e8"/>
+    <text x="353" y="428" font-size="10.5" fill="#8c959f">Dashboard</text><text x="421" y="428" font-size="10.5" font-weight="700" fill="#0969da">Transactions</text><text x="503" y="428" font-size="10.5" fill="#8c959f">Budgets</text>
+  </g>
+
+  <g>
+    <rect x="582" y="60" width="238" height="392" rx="30" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="592" y="72" width="218" height="368" rx="22" fill="#f6f8fa"/>
+    <rect x="681" y="78" width="40" height="8" rx="4" fill="#d0d7de"/>
+    <text x="608" y="112" font-size="16" font-weight="700" fill="#1f2328">Budgets</text>
+    <rect x="602" y="130" width="198" height="66" rx="8" fill="#ffffff" stroke="#e1e4e8"/>
+    <text x="616" y="152" font-size="12" font-weight="600" fill="#1f2328">Food</text><text x="786" y="152" text-anchor="end" font-size="11" fill="#656d76">$42 / $300</text>
+    <rect x="616" y="164" width="170" height="8" rx="4" fill="#eaeef2"/><rect x="616" y="164" width="24" height="8" rx="4" fill="#cf222e"/>
+    <rect x="602" y="204" width="198" height="66" rx="8" fill="#ffffff" stroke="#e1e4e8"/>
+    <text x="616" y="226" font-size="12" font-weight="600" fill="#1f2328">Transport</text><text x="786" y="226" text-anchor="end" font-size="11" fill="#656d76">$15 / $100</text>
+    <rect x="616" y="238" width="170" height="8" rx="4" fill="#eaeef2"/><rect x="616" y="238" width="26" height="8" rx="4" fill="#0969da"/>
+    <rect x="602" y="278" width="198" height="72" rx="8" fill="#ffffff" stroke="#f0b6b3"/>
+    <text x="616" y="300" font-size="12" font-weight="600" fill="#1f2328">Fun</text><text x="786" y="300" text-anchor="end" font-size="11" font-weight="700" fill="#cf222e">$60 / $50</text>
+    <rect x="616" y="312" width="170" height="8" rx="4" fill="#eaeef2"/><rect x="616" y="312" width="170" height="8" rx="4" fill="#cf222e"/>
+    <text x="616" y="338" font-size="10.5" font-weight="700" fill="#cf222e">Over budget</text>
+    <rect x="592" y="408" width="218" height="32" fill="#ffffff"/><line x1="592" y1="408" x2="810" y2="408" stroke="#e1e4e8"/>
+    <text x="624" y="428" font-size="10.5" fill="#8c959f">Dashboard</text><text x="692" y="428" font-size="10.5" fill="#8c959f">Transactions</text><text x="774" y="428" font-size="10.5" font-weight="700" fill="#0969da">Budgets</text>
+  </g>
+</svg>
